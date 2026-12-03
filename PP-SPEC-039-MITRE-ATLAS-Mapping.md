@@ -5,7 +5,7 @@
 | Status | DRAFT v0.1 |
 | Author | Craig Thomas Ellrod |
 | Date | October 1, 2026 |
-| License | Apache License 2.0 |
+| License | CC BY 4.0 (earlier releases Apache License 2.0) |
 | Maps to | MITRE ATLAS |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -90,7 +90,7 @@ External frameworks can identify **what to test**: threats, vulnerabilities, tec
 
 No external framework is required for Proof Protocol to operate. A Proof Protocol implementation MAY use MITRE ATLAS, MAESTRO, OWASP, AIVSS, AAGATE, a proprietary threat model, another recognized framework, or no external framework at all when the test condition is otherwise sufficiently defined.
 
-Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or independent corroboration requirements.
+Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or proof requirements.
 
 A framework mapping therefore establishes **interoperability**, not architectural dependency.
 
@@ -110,7 +110,7 @@ MITRE ATLAS is external work maintained by MITRE. MITRE names, ATLAS names, iden
 
 The public ATLAS data repository has been distributed under the **Apache License 2.0**. Specific MITRE content, marks, websites, or other materials may carry additional or different terms and SHOULD be checked at their authoritative source before reuse.
 
-This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 ## 11. Versioning
 
@@ -118,4 +118,4 @@ This mapping is versioned independently of MITRE ATLAS. Material upstream change
 
 ---
 
-*Proof Protocol · proofprotocol.io · Apache License 2.0*
+*Proof Protocol · proofprotocol.io · CC BY 4.0*
